@@ -1,9 +1,32 @@
 
-   
-let diaEvento = new Date('December 29, 2026 21:30:00').getTime();
+let diaEvento = new Date('December 29, 2026 21:00:00').getTime();
 let boton = document.querySelector("#btn")
 
+// Lógica para simular la carga y actualizar el porcentaje
+    const percentageEl = document.getElementById('percentage');
+    const progressBarEl = document.getElementById('progress-bar');
+    const preloaderEl = document.getElementById('preloader');
 
+    let currentProgress = 0;
+
+    const interval = setInterval(() => {
+      // Incremento aleatorio para dar sensación de carga real
+      currentProgress += Math.floor(Math.random() * 8) + 2;
+
+      if (currentProgress >= 100) {
+        currentProgress = 100;
+        clearInterval(interval);
+        
+        // Ocultar el preloader al terminar
+        setTimeout(() => {
+          preloaderEl.classList.add('hidden');
+          document.body.style.overflow = 'auto'; // Habilitar scroll de la página
+        }, 500);
+      }
+
+      percentageEl.textContent = `${currentProgress}%`;
+      progressBarEl.style.width = `${currentProgress}%`;
+    }, 120);
 
 // diaEvento = new Date().getTime() + 1_000 * 20;
 
@@ -47,17 +70,12 @@ function pintarElementos(dia, hora, minuto, segundo) {
 
     minuto = (minuto < 10) ? '0' + minuto : minuto;
 
-    hora = (hora < 10) ? ': 0'  +  hora : hora;
+    hora = (hora < 10) ? '0' + hora : hora;
 
     creDia.innerHTML = dia;
     creHora.innerHTML = hora;
     creMinuto.innerHTML = minuto;
     creSegundo.innerHTML = segundo;
-}
-
-function diaEventoAhora () {
-    alert('Dia del Evento!!!');
-    // Todo el codigo cuando el evento llegue
 }
 
 
