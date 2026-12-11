@@ -1,6 +1,6 @@
 
    
-let diaEvento = new Date('January 29, 2027 21:30:00').getTime();
+let diaEvento = new Date('December 29, 2026 21:30:00').getTime();
 let boton = document.querySelector("#btn")
 
 
