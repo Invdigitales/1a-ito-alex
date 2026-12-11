@@ -1,0 +1,1165 @@
+.click {
+    padding: 2px 10px;
+    margin-top: -150%;
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+   background-image: url(./imagenes/45e46f49fb55a01ba4e4685d985abf48.gif);
+   background-size: 120%;
+    box-shadow: 1px 1px 30px -5px#a6a6a6; 
+    cursor: pointer;
+    margin-left: 81%;
+    border-radius: 50%;
+    background-color: #4a4a4a;
+  }
+  
+  .melodia{
+    color: #ffffff;
+  }
+
+
+
+  
+  
+  .portada{
+    width: 100%;
+    margin-top: -5%;
+  }
+    
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+      .cuenta-regresiva {
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        gap: 1em;
+        padding: 0.3em;
+        margin-top: -1%;
+    }
+    
+  .portada{
+    width: 100%;
+  }
+    
+    .cr-time > span {
+        font-size: 32px;
+        font-weight: bold;
+        color: #345d7e;
+        font-family: 'Julius Sans One', sans-serif;
+        
+        
+    }
+    .cr-desc {
+        color: #737373;
+        font-weight: 500;
+        font-family: 'Julius Sans One', sans-serif;
+        font-size: 18px;
+        
+    }
+    .cr-block {
+        border-radius: 5px;
+        padding: 0.1em 0.2em;
+      
+    }
+    
+    
+    .segundo{
+  width: 17%;
+  margin-top: -25%;
+  margin-left: 68%;
+    }
+  
+    
+  
+    .amor {
+      width: 10%;
+      margin-left: 45%;
+      margin-top: 75%;
+    }
+      
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #e9e9e9;
+        z-index: 9999;
+      
+      }
+      
+      .preloader::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 40px;
+        margin: -20px 0 0 -20px;
+        border: 4px solid #76bac204; /* Color del círculo */
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: spin 6s linear infinite;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      
+      }
+      
+      .loaded {
+        overflow: auto;
+      }
+      
+      .loaded .preloader {
+        transition-property: opacity, left;
+        transition-duration: 0.95s, 0s;
+        transition-delay: 0s, 0.95s;
+        opacity: 0;
+        left: 100%;
+      }
+  .whatsap{
+width: 30%;
+display: block;
+  margin: 0 auto;
+  margin-top: -195%;
+
+
+}
+
+.falta{
+  font-family: "Aboreto", system-ui;
+  text-align: center;
+  font-size: 35px;
+  color: #376282;
+  margin-top: 20px;
+}
+ 
+
+.linea {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(to bottom, #8ab4c6c9, rgba(122,165,184,0));
+  filter: blur(1px);
+  margin-top: -7%;
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+.portad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+}
+
+/* CONTENIDO */
+.contenido {
+  max-width: 400px;
+}
+
+/* TITULOS */
+.titulo {
+  font-size: 40px;
+  letter-spacing: 4px;
+  color: #2c4a66;
+  margin-bottom: 40px;
+  font-family: "Aboreto", system-ui;
+}
+
+.subtitulo {
+  font-size: 30px;
+  color: #8aa3b5;
+  margin-top: 30px;
+  margin-bottom: 5px;
+  font-family: "Aboreto", system-ui;
+}
+
+/* TEXTO */
+.texto {
+  font-size: 20px;
+  color: #5f6f7a;
+  margin-bottom: 25px;
+}
+
+/* BOTONES */
+
+
+.btn:hover {
+  background-color: #17486f;
+  
+}
+.ubi{
+      padding: 2px 10px;
+       font-family: "Aboreto", system-ui;
+background-image: url(./imagenes/confeti.gif);
+      font-size: 20px;
+      border: none;
+      color: #fcfcfc;
+     background-size: 150%;
+      box-shadow: 1px 1px 30px -5px#98ced2; 
+      cursor: pointer;
+      background-color: #345d7e;
+      text-decoration: none;
+      border-radius: 5px;
+margin-left: 32%;
+
+
+    }
+
+
+
+
+/* LINEA CON SOMBRA (la azul de tu imagen) */
+.linea-sombra {
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(to right, transparent, #1e4d7a, transparent);
+  box-shadow: 0px -5px 15px rgba(0,0,0,0.2);
+  
+}
+
+  .copas{
+    width: 20%;
+    display: block;
+  margin: 0 auto;
+    margin-top: 5%;
+    
+  }
+
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #f5f5f5;
+}
+
+/* SECCIÓN */
+.galeria {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* TITULO */
+.titulo {
+  font-size: 40px;
+  letter-spacing: 3px;
+  color: #2c4a66;
+  margin-bottom: 10px;
+}
+
+/* TEXTO */
+.descripcion {
+  color: #6c7a86;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* ICONO */
+.icono {
+  width: 10%;
+    display: block;
+  margin: 0 auto;
+    margin-top: 5%;
+}
+
+/* CONTENEDOR DE FOTOS */
+.contenedor-fotos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 15%;
+}
+
+/* TARJETAS */
+.card {
+  background-color: #e1e4e6;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:nth-child(2) {
+  background-color: #dcdee1;
+}
+
+/* IMAGEN */
+.card img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* PUNTITO ABAJO */
+.punto {
+  width: 10px;
+  height: 10px;
+  background-color: #9fb3c3;
+  border-radius: 50%;
+  margin: 40px auto 0;
+}
+
+
+
+/* FONDO GENERAL */
+.dresscode-section {
+  background-color: #aebdc8;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.card-dresscode {
+  background-color: #f3f3f3;
+  width: 100%;
+  max-width: 600px;
+  padding: 60px 30px;
+  text-align: center;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.titulo {
+  font-size: 32px;
+  letter-spacing: 3px;
+  color: #2c4a66;
+  margin-bottom: 40px;
+}
+
+/* ICONO */
+.percha{
+  width: 20%;
+    display: block;
+  margin: 0 auto;
+    margin-top: 5%;
+}
+
+/* TEXTO */
+.texto {
+  font-size: 18px;
+  color: #5f6f7a;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+/* BOTON */
+.btn {
+  display: inline-block;
+  background-color: #0f2f4a;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #17486f;
+}
+
+
+/* SECCION GENERAL */
+.musicaa {
+  margin-top: -5%;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* TITULO */
+.titulo-musicaa {
+ 
+  font-family: "Aboreto", system-ui;
+  text-align: center;
+  font-size: 35px;
+  color: #376282;
+  margin-top: 20px;
+}
+.titulo-fiesta {
+ 
+  font-family: "Aboreto", system-ui;
+  text-align: center;
+  font-size: 35px;
+  color: #376282;
+  margin-top: 20px;
+}
+
+/* DESCRIPCION */
+.desc-musicaa {
+  font-size: 20px;
+  color: #5f6f7a;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.card-musica {
+  background-color: #f3f3f3;
+  max-width: 650px;
+  margin: auto;
+  padding: 60px 30px;
+  border-radius: 25px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* SUBTITULO */
+.subtitulo {
+  font-size: 28px;
+  letter-spacing: 3px;
+  color: #2c4a66;
+  margin-bottom: 30px;
+}
+
+/* ICONO */
+.icono {
+  font-size: 50px;
+  color: #9fb3c3;
+  margin-bottom: 30px;
+}
+
+/* TEXTO */
+.texto {
+  font-size: 18px;
+  color: #5f6f7a;
+  margin-bottom: 40px;
+}
+
+/* BOTON */
+.btn {
+  display: inline-block;
+  background-color: #0f2f4a;
+  color: #fff;
+  padding: 14px 35px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #17486f;
+}
+
+
+.rsvp-form {
+
+  margin: 0 auto;
+   font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  color: #414141;
+  text-align: center;
+ 
+}
+
+.rsvp-form label {
+  display: block;
+  margin-top: -20px;
+  font-size: 13px;
+}
+
+.rsvp-form input[type="text"] {
+  width: 80%;
+  background:   rgb(255, 255, 255); 
+  border: none;
+  border-bottom: 1px solidrgb(143, 140, 140)2;
+  padding: 8px 0;
+  color: #3c3c3c;
+  margin-top: 3%;
+}
+
+.rsvp-form input::placeholder {
+  color: #4a4545;
+}
+
+.rsvp-form button {
+  margin-top: 30px;
+  padding: 12px;
+  width: 80%;
+  border: 1px solid #bab3b3;
+  background:  #667c91;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.rsvp-form button:hover {
+  background: #ffffff;
+  color: #36518a;
+}
+/* FONDO */
+.tips-section {
+  background-color: #edf8ff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.card-tips {
+  background-color: #f3f3f3;
+  width: 100%;
+  max-width: 600px;
+  padding: 60px 30px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.titulo {
+  font-size: 32px;
+  letter-spacing: 3px;
+  color: #2c4a66;
+  margin-bottom: 40px;
+}
+
+/* ICONO */
+.icono {
+  font-size: 55px;
+  color: #9fb3c3;
+  margin-bottom: 30px;
+}
+
+/* TEXTO */
+.texto {
+  font-size: 18px;
+  color: #5f6f7a;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+.tarjeta{
+   width: 15%;
+    display: block;
+  margin: 0 auto;
+    margin-top: 5%;}
+/* BOTON */
+.btn {
+  display: inline-block;
+  background-color: #0f2f4a;
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #17486f;
+}
+
+ .final{
+    width: 100%;
+    margin-top: -4%;
+    
+  }
+
+
+  .corazonfinal{
+width: 100%;
+display: block;
+  margin: 0 auto;
+
+
+
+}
+.centrar{
+  display: block;
+  margin: 0 auto;
+  margin-top: 41%;
+
+}
+.footer-invitacion {
+  background-color: #f8f6f4; /* Tono crema suave, podés adaptarlo a tu paleta */
+  color: #5a5550;
+  text-align: center;
+  padding: 28px 16px;
+  font-family: 'Montserrat', sans-serif; /* O la fuente principal de tu web */
+  font-size: 13px;
+  line-height: 1.6;
+  border-top: 1px solid #e6e0d8;
+  margin-top: 100%;
+}
+
+.footer-invitacion p {
+  margin: 0;
+}
+
+.footer-credito {
+  margin-bottom: 6px !important;
+  letter-spacing: 0.3px;
+}
+
+.footer-invitacion a {
+  color: #2c2825;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.footer-invitacion a:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.footer-datos {
+  font-size: 12px;
+  color: #7d7670;
+}
+
+
+
+/* Fondo general */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-color: #f4f6f8; /* color celeste/gris */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Contenido */
+.contenido {
+  max-width: 600px;
+}
+
+.fotos {
+   font-family: "Aboreto", system-ui;
+  text-align: center;
+  font-size: 35px;
+  color: #376282;
+  margin-top: -55%;
+}
+
+/* Subtítulo */
+.subtitulo {
+  font-size: 18px;
+  color: #4a6a85;
+  margin-bottom: 40px;
+}
+
+/* Icono */
+.icono img {
+  width: 60px;
+  opacity: 0.5;
+  margin-bottom: 20px;
+}
+
+/* Hashtag */
+.hashtag {
+  font-size: 32px;
+  color: #3b5c7a;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #0d2c4a;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #123a63;
+}
+
+ .instagram img{
+    width: 10%;
+    display: block;
+  margin: 0 auto;
+    margin-top: -3%;
+    
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.parrafo1{
+      text-align: center;
+      font-family: 'Julius Sans One', sans-serif;
+           font-size: 20px;
+           color: #626262;
+           font-weight: 600;
+           margin-top: 20%;
+    }
+  .seccion-fiesta{
+    margin-top: -5%;
+  }
+  .seccion-regalo{
+    margin-top: -4%;
+  }
+  
+  .frase{
+    text-align: center;
+    font-size: 28px;
+    color: #636363;
+    font-weight: 550;
+    margin: 13%;
+    font-family: 'Dancing Script', cursive; 
+    margin-top: 20%;
+  }
+  .fiesta{
+      font-size: 40px;
+  letter-spacing: 3px;
+  color: #2c4a66;
+  margin-bottom: 10px;
+  }
+  .obsequio{
+    text-align: center;
+    font-size: 35px;
+    color: #b88d2c;
+    margin-top: 2%; 
+    font-weight: 550;
+    margin: 13%;
+    font-family: 'Dancing Script', cursive; 
+  }
+  
+
+ 
+  .regalo{
+    width: 22%;
+    margin-left: 38%;
+    margin-top: -10%;
+    
+  }
+  .caja-audio{
+    margin-top: 15%;
+  }
+  .Play{
+  
+     font-family: "Aboreto", system-ui;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 5%;
+    font-weight: 600;
+   color: #376282;
+   
+   }
+   .ados{
+    text-decoration: none;
+   }
+   .frasedos{
+  text-align: center;
+    font-size: 30px;
+    color: #4c4c4c;
+    margin-top: 13%; 
+   font-family: "Allura", cursive;
+    font-weight: 400;
+   }
+    h5{
+    font-size: 15px;
+    text-align: center;
+    margin-top: -5%;
+    
+    
+    }
+    .audio{
+      width: 45%;
+      height: 30px;
+      margin-left: 28%;
+      background-color:  #ffffff;
+      color: #3d3d3d;
+      margin-top: 5%;
+      
+  }
+   .musica{
+  text-align: center;
+  font-family: "Allura", cursive;
+   font-size: 25px;
+   color: #242424;
+   font-weight: 500; 
+margin-top: 20%;
+ }
+  .parrafodos{
+    text-align: center;
+    font-size: 25px;
+    color: #4c4c4c;
+    margin-top: 5%; 
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 400;
+         
+  }
+  
+       
+  
+   
+
+    
+    .boton{
+text-align: center;
+margin-top: 10%;
+    }
+
+
+    .form{
+      width: 14%;
+      margin-left: 45%;
+      margin-top: -17%;
+      
+    }
+
+
+.dorado{
+  width: 100%;
+  margin-top: -15%;
+}
+
+.chat{
+width: 20%;
+margin-left: 10% ;
+
+}
+.aita{
+  width: 25%;
+margin-left: 5% ;
+}
+.a2{
+  text-decoration: none;
+}
+.mauri{
+  width: 25%;
+margin-left: 5% ;
+}
+.hojas{
+  width: 65%;
+margin-left:-15% ;
+}
+
+
+
+.parrafoDe{
+  text-align: center;
+  font-size: 22px;
+  color: #4b4b4b;
+  margin-top: 12%; 
+  margin: 10%;
+  font-family: "Arsenal SC", sans-serif;
+  font-weight: 500;
+  background-size:30%;
+  background-color: #e9fdfd;
+
+}
+.parrafo3{
+  text-align: center;
+    font-size: 30px;
+    color: #4c4c4c;
+    margin-top: 5%; 
+     font-family: "Allura", cursive;
+    font-weight: 400;
+       
+}
+
+
+.carousel-inner img{
+  width: 90%;
+  margin-left: 5%;
+  margin-top: 10%;
+}
+
+
+
+
+.esperamos{
+  text-align: center;
+    font-size: 25px;
+    color: #4c4c4c;
+    margin-top: 15%; 
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 400;
+ 
+}
+
+.click2{
+ padding: 2px 10px;
+      font-family: "Arsenal SC", sans-serif;
+      margin-top: 5%;
+      font-size: 25px;
+      font-weight: 400;
+      border: none;
+      border-radius: 20px;
+      color: #fcfcfc;
+     background-image: url(./IMAGENES/confeti.gif);
+     background-size: 150%;
+      box-shadow: 1px 1px 30px -5px#d2c598; 
+      cursor: pointer;
+      background-color: #b88d2c;
+      text-decoration: none;
+      margin-left: 37%;
+}
+.tecla {
+  margin-top: -50%;
+   margin-left: 50%;
+  }
+  
+  
+  .box__copyright {
+    max-width: 1200px;
+    padding: 18px 7px;
+    text-align: center;
+    margin-top: 50%;
+    background-color: #ffffff;
+    font-size: 100%;
+  }
+  
+  .box__copyright p {
+    margin-top: -10px;
+    color: #c3b1b1;
+    font-size: 12px;
+    text-align: center;
+  }
+  
+  .box__copyright a {
+    text-decoration: none;
+    color: #91a891;
+  }
+  /* --- PORTADA LIMPIA SOBRE FONDO BLANCO --- */
+    .pantalla-sobre {
+      position: fixed;
+      inset: 0;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      padding: 20px;
+      background-image: url(./imagenes/FONDO\ 1.jpeg);
+      background-size: 100%;
+      transition: opacity 0.9s ease, visibility 0.9s ease;
+    }
+
+    .pantalla-sobre.ocultar {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* --- CONTENEDOR DEL SOBRE AZUL ACERADO --- */
+    .sobre-wrapper {
+      position: relative;
+      width: 320px;
+      height: 215px;
+      background-color: #1b355b; /* Fondo interior del sobre */
+      box-shadow: 0 14px 28px rgba(105, 131, 164, 0.923);
+      perspective: 1100px;
+      
+    }
+
+    /* Tarjeta interior que asoma al abrir */
+    .tarjeta-interior {
+      position: absolute;
+      bottom: 6px;
+      left: 4%;
+      width: 92%;
+      height: 88%;
+      background: #fcfbfa;
+      border: 1px solid #e0adec;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+      transition: transform 0.85s cubic-bezier(0.34, 1.56, 0.64, 1) 0.25s;
+    }
+
+    .tarjeta-interior span {
+      color: #c9d7ea;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+
+    .tarjeta-interior small {
+      color: #183862;
+      font-style: italic;
+      font-size: 15px;
+      margin-top: 3px;
+    }
+
+    /* Solapas laterales e inferior */
+    .solapas-base {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* Solapa superior (se abre hacia arriba/atrás) */
+    .solapa-superior {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 132px;
+      transform-origin: top;
+      transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.2s ease 0.3s;
+      z-index: 4;
+      pointer-events: none;
+      filter: drop-shadow(0 4px 5px rgba(234, 211, 127, 0.905));
+    }
+
+    /* --- BOTÓN ESTRELLA DE MAR --- */
+    .btn-estrella {
+      position: absolute;
+      top: 118px;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-8deg);
+      width: 68px;
+      height: 68px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      z-index: 6;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+      filter: drop-shadow(0 5px 7px rgba(230, 143, 227, 0.851));
+      transition: transform 0.35s ease, opacity 0.35s ease;
+      animation: pulsoEstrella 2.6s infinite ease-in-out;
+    }
+
+    .btn-estrella:hover {
+      transform: translate(-50%, -50%) rotate(0deg) scale(1.1);
+    }
+
+    .btn-estrella:active {
+      transform: translate(-50%, -50%) scale(0.94);
+    }
+
+    @keyframes pulsoEstrella {
+      0%, 100% {
+        transform: translate(-50%, -50%) rotate(-8deg) scale(1);
+      }
+      50% {
+        transform: translate(-50%, -50%) rotate(-5deg) scale(1.06);
+      }
+    }
+
+    /* --- FRASE CALIGRÁFICA DEBAJO DEL SOBRE --- */
+    .frase-inferior {
+      margin-top: 15px;
+  font-family: 'Julius Sans One', sans-serif;
+      font-size: 20px;
+      color: #445974;
+      letter-spacing: 0.5px;
+      text-align: center;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* --- ESTADOS AL ABRIR --- */
+    .sobre-wrapper.abierto .btn-estrella {
+      animation: none;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.5);
+      pointer-events: none;
+    }
+
+    .sobre-wrapper.abierto .solapa-superior {
+      transform: rotateX(180deg);
+      z-index: 1;
+      filter: none;
+    }
+
+    .sobre-wrapper.abierto .tarjeta-interior {
+      transform: translateY(-76px);
+      z-index: 2;
+    }
+
+    /* --- CONTENIDO DE LA INVITACIÓN --- */
+    .contenido-invitacion {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      color: #264978;
+    }
+
+    .contenido-invitacion h1 {
+      font-size: 2.6rem;
+      margin-bottom: 10px;
+    }
+    
